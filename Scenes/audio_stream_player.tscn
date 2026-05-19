@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dmlo05sbujdfq"]
+
+[ext_resource type="AudioStream" uid="uid://cind8l2akot6i" path="res://Assests/music/time_for_adventure.mp3" id="1_px1li"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=1693885253]
+stream = ExtResource("1_px1li")
+autoplay = true
